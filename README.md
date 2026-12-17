@@ -5,11 +5,11 @@
 
 - 🌱 I’m currently learning **ASP.NET Core, Blazor**
 
-- 👨‍💻 Most of my projects are available at [https://portfolio.kkurowski.com](https://portfolio.kkurowski.com)
+- 👨‍💻 Most of my projects are available at [https://krzysztofkurowski.pl](https://krzysztofkurowski.pl)
 
-- 📫 How to reach me **krzysztofkurowski.main@gmail.com**
+- 📫 How to reach me **kontakt@krzysztofkurowski.pl**
 
-- 📄 Know about my experiences [https://portfolio.kkurowski.com/KrzysztofKurowskiCV.pdf](https://portfolio.kkurowski.com/KrzysztofKurowskiCV.pdf)
+- 📄 Know about my experiences [https://krzysztofkurowski.pl/KrzysztofKurowskiCV.pdf](https://krzysztofkurowski.pl/KrzysztofKurowskiCV.pdf)
 
 
 <!--<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=calku0&show_icons=true&theme=midnight-purple&locale=en&layout=compact" alt="calku0" /></p> -->
